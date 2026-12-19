@@ -1,0 +1,6 @@
+{
+  "name": "Face ID Office",
+  "description": "Xodimlar davomatini haqiqiy kamera va biometrik yuzni tanish texnologiyasi orqali boshqarish platformasi.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
